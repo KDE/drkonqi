@@ -97,6 +97,10 @@ ecm_set_disabled_deprecation_versions(QT 5.15.2
     KF 5.240
 )
 
+if(KF6_VERSION VERSION_GREATER_EQUAL "6.33.0")
+    add_definitions(-DQT_NO_QPAIR)
+endif()
+
 find_package(Systemd 255)
 set_package_properties(Systemd PROPERTIES TYPE REQUIRED PURPOSE "Coredumpd integration.")
 
