@@ -52,6 +52,7 @@ Name[sv]=Dr Konqi
 Name[tg]=Dr Konqi
 Name[tr]=Dr. Konqi
 Name[uk]=Dr Konqi
+Name[uz]=Dr Konqi
 Name[vi]=Dr Konqi
 Name[zh_CN]=Dr Konqi
 Name[zh_TW]=Dr Konqi
