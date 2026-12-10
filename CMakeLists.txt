@@ -63,7 +63,6 @@ find_package(
         CoreAddons
         Config
         Service
-        JobWidgets
         KIO
         Crash
         WidgetsAddons

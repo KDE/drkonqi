@@ -132,7 +132,6 @@ target_link_libraries(DrKonqiInternal
         KF6::I18n
         KF6::CoreAddons
         KF6::ConfigGui
-        KF6::JobWidgets
         KF6::KIOCore
         KF6::KIOGui
         KF6::Crash
