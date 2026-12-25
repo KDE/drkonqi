@@ -422,5 +422,3 @@ QString DrKonqi::metadataFile()
 {
     return instance()->m_metadataFile;
 }
-
-#include "drkonqi.moc"
