@@ -6,21 +6,22 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2010, 2011, 2012.
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: drkonqi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-19 01:09+0000\n"
-"PO-Revision-Date: 2026-11-11 12:13+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -41,7 +42,7 @@ msgid ""
 "<placeholder>In detail, tell us what you were doing  when the application "
 "crashed.</placeholder>"
 msgstr ""
-"<placeholder>Sīki aprakstiet, ko darījāt, pirms programma avarēja.</"
+"<placeholder>Sīki aprakstiet, ko darījāt, pirms lietotne avarēja.</"
 "placeholder>"
 
 #: coredump/dumpexcavator/automaticcoredumpexcavator.cpp:37
@@ -67,7 +68,7 @@ msgstr "Pamatatmiņas izmetes datne nepastāv: %1"
 msgctxt "diagnostic error. %1 is the numeric exit code"
 msgid "Core dump file extraction process failed with code: %1"
 msgstr ""
-"Pamatatmiņās izmetes datnes izvilkšanas process neizdevās ar kļūdas kodu: %1"
+"Pamatatmiņas izmetes datnes izvilkšanas process neizdevās ar kļūdas kodu: %1"
 
 #: coredump/dumpexcavator/automaticcoredumpexcavator.cpp:92
 #, kde-format
@@ -109,7 +110,7 @@ msgstr "(C) 2020—2022, „DrKonqi“ autori"
 #, kde-format
 msgctxt "@info:shell"
 msgid "The <PID> of the program"
-msgstr "Programmas <PID>"
+msgstr "Lietotnes <PID>"
 
 #: coredump/gui/main.cpp:195 main.cpp:152
 #, kde-format
@@ -128,14 +129,13 @@ msgstr "Nerādīt paziņojumu, bet uzreiz palaist atkļūdošanas logu"
 msgctxt "@info"
 msgid ""
 "Start the application showing only a notification that a process has crashed"
-msgstr ""
-"Palaist lietojumprogrammu, parādīt tikai paziņojumu, ka process ir avarējis"
+msgstr "Palaist lietotni, parādot tikai paziņojumu, ka process ir avarējis"
 
 #: coredump/gui/main.cpp:200 main.cpp:153
 #, kde-format
 msgctxt "@info:shell"
 msgid "The program has already been restarted"
-msgstr "Programma jau ir pārstartēta"
+msgstr "Lietotne jau ir pārstartēta"
 
 #: coredump/gui/main.cpp:201 main.cpp:165
 #, kde-format
@@ -162,7 +162,7 @@ msgid ""
 "Debugging is not possible for crashes of software run inside a Flatpak "
 "sandbox at this time."
 msgstr ""
-"Šobrīd atkļūdošana nav iespējama „Flatpak“ smilškastē palaistu programmu "
+"Šobrīd atkļūdošana nav iespējama „Flatpak“ smilškastē palaistu lietotņu "
 "avāriju gadījumā."
 
 #: coredump/gui/Patient.cpp:201
@@ -172,8 +172,8 @@ msgid ""
 "Debugging is not possible for crashes of software run inside a Snap sandbox "
 "at this time."
 msgstr ""
-"Šobrīd atkļūdošana nav iespējama „Snap“ smilškastē palaistu programmu "
-"avāriju gadījumā."
+"Šobrīd atkļūdošana nav iespējama „Snap“ smilškastē palaistu lietotņu avāriju "
+"gadījumā."
 
 #: coredump/gui/Patient.cpp:205
 #, kde-format
@@ -195,7 +195,7 @@ msgstr "Šai avārijai atkļūdošana vairs nav iespējama."
 #, kde-format
 msgctxt "@info"
 msgid "Reporting is not supported for Flatpak applications at this time."
-msgstr "„Flatpak“ programmām ziņošana par kļūdām nav atbalstīta."
+msgstr "„Flatpak“ lietotnēm ziņošana par kļūdām nav atbalstīta."
 
 #: coredump/gui/Patient.cpp:238
 #, kde-format
@@ -234,7 +234,7 @@ msgstr "KDE"
 #: coredump/gui/qml/DetailsPage.qml:25
 msgctxt "@title"
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: coredump/gui/qml/DetailsPage.qml:35
 msgctxt "@action"
@@ -280,13 +280,13 @@ msgstr "Pārskats"
 #, kde-format
 msgctxt "Notification text"
 msgid "The application closed unexpectedly."
-msgstr "Programma aizvērās negaidīti."
+msgstr "Lietotne aizvērās negaidīti."
 
 #: coredump/gui/statusnotifier.cpp:32
 #, kde-format
 msgctxt "Notification text"
 msgid "Please report this error to help improve this software."
-msgstr "Ziņojiet par šo kļūdu, lai palīdzētu uzlabot programmu."
+msgstr "Ziņojiet par šo kļūdu, lai palīdzētu uzlabot šo programmatūru."
 
 #: coredump/gui/statusnotifier.cpp:34
 #, kde-format
@@ -294,8 +294,7 @@ msgctxt "Notification text"
 msgid ""
 "The application closed unexpectedly. A report is being automatically "
 "submitted."
-msgstr ""
-"Programma negaidīti aizvērās. Kļūdas ziņojums ir iesniegts automātiski."
+msgstr "Lietotne negaidīti aizvērās. Kļūdas ziņojums ir iesniegts automātiski."
 
 #: coredump/gui/statusnotifier.cpp:46 coredump/gui/statusnotifier.cpp:124
 #, kde-format
@@ -306,7 +305,7 @@ msgstr "„%1“ aizvērās negaidīti"
 #: coredump/gui/statusnotifier.cpp:63
 #, kde-format
 msgid "Please report this error to help improve this software."
-msgstr "Ziņojiet par šo kļūdu, lai palīdzētu uzlabot programmu."
+msgstr "Ziņojiet par šo kļūdu, lai palīdzētu uzlabot šo programmatūru."
 
 #: coredump/gui/statusnotifier.cpp:70
 #, kde-format
@@ -316,7 +315,7 @@ msgstr "Ziņot par &kļūdu"
 #: coredump/gui/statusnotifier.cpp:76
 #, kde-format
 msgid "&Restart Application"
-msgstr "&Pārstartēt programmu"
+msgstr "&Pārstartēt lietotni"
 
 #: coredump/gui/statusnotifier.cpp:87
 #, kde-format
@@ -346,13 +345,13 @@ msgstr "Ziņot par kļūdu"
 #, kde-format
 msgctxt "Notification action button, keep short"
 msgid "Restart App"
-msgstr "Pārstartēt programmu"
+msgstr "Pārstartēt lietotni"
 
 #: coredump/launcher/GlobalNotifierTruck.cpp:106
 #, kde-format
 msgctxt "@title:notification"
 msgid "Application Crash"
-msgstr "Programma avarēja"
+msgstr "Lietotne avarēja"
 
 #: coredump/launcher/GlobalNotifierTruck.cpp:110
 #, kde-kuit-format
@@ -372,7 +371,7 @@ msgctxt ""
 "@title:notification service refers to a background service such as kwalletd "
 "or kded"
 msgid "Service Crash"
-msgstr "Serviss avarēja"
+msgstr "Pakalpojums avarēja"
 
 #: coredump/launcher/GlobalNotifierTruck.cpp:116
 #, kde-kuit-format
@@ -384,7 +383,7 @@ msgstr "<command>%1</command> saskārās ar fatālu kļūdu un tika aizvērts."
 #, kde-format
 msgctxt "@action:button show crash details"
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: coredump/launcher/GlobalNotifierTruck.cpp:125
 #, kde-format
@@ -414,7 +413,7 @@ msgstr "LLDB"
 #, kde-format
 msgctxt "@info:progress"
 msgid "Requesting installation of missing debug symbols packages..."
-msgstr "Pieprasa trūkstošo atkļūdošanas simbolu pakotņu instalāciju..."
+msgstr "Pieprasa trūkstošo atkļūdošanas simbolu pakotņu instalēšanu…"
 
 #: debugpackageinstaller.cpp:53
 #, kde-format
@@ -431,7 +430,7 @@ msgstr "Trūkst atkļūdošanas simbolu"
 #, kde-format
 msgctxt "@info"
 msgid "Could not find debug symbol packages for this application."
-msgstr "Neizdevās atrast atkļūdošanas simbolu pakotnes šai programmai."
+msgstr "Neizdevās atrast atkļūdošanas simbolu pakotnes šai lietotnei."
 
 #: debugpackageinstaller.cpp:98
 #, kde-format
@@ -473,7 +472,7 @@ msgstr "Avāriju apstrādātājs"
 #: main.cpp:129
 #, kde-format
 msgid "Crash Handler gives the user feedback if a program has crashed."
-msgstr "Avāriju apstrādātājs informē lietotāju par programmas avāriju."
+msgstr "Avāriju apstrādātājs informē lietotāju par lietotnes avāriju."
 
 #: main.cpp:132
 #, kde-format
@@ -514,7 +513,7 @@ msgstr "Pārtvertais signāls <numurs>"
 #, kde-format
 msgctxt "@info:shell"
 msgid "<Name> of the program"
-msgstr "Programmas <nosaukums>"
+msgstr "Lietotnes <nosaukums>"
 
 #: main.cpp:145
 #, kde-format
@@ -526,7 +525,7 @@ msgstr "<Ceļš> uz izpilddatni"
 #, kde-format
 msgctxt "@info:shell"
 msgid "The <version> of the program"
-msgstr "Programmas <versija>"
+msgstr "Lietotnes <versija>"
 
 #: main.cpp:147
 #, kde-format
@@ -538,7 +537,7 @@ msgstr "Izmantojamā kļūdas <adrese>"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Translated <name> of the program"
-msgstr "Tulkots programmas <nosaukums>"
+msgstr "Tulkots lietotnes <nosaukums>"
 
 #: main.cpp:149
 #, kde-format
@@ -550,13 +549,13 @@ msgstr "„Bugzilla“ produkta nosaukums"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Startup <ID> of the program"
-msgstr "Programmas palaišanas <ID>"
+msgstr "Lietotnes palaišanas <ID>"
 
 #: main.cpp:156
 #, kde-format
 msgctxt "@info:shell"
 msgid "Keep the program running and generate the backtrace at startup"
-msgstr "Palaižoties paturēt programmu darbojamies un ģenerēt tās atpakaļceļu"
+msgstr "Paturēt lietotni darbojoties un ģenerēt atpakaļceļu palaišanas brīdī"
 
 #: main.cpp:158
 #, kde-format
@@ -618,7 +617,7 @@ msgstr "Nē"
 #: qml/ContextPage.qml:42
 msgctxt "@info/rich"
 msgid "Does the application crash again if you repeat the same situation?"
-msgstr "Vai programma atkārtoti avarē, ja veicat tādas pašas darbības?"
+msgstr "Vai lietotne atkārtoti avarē, ja veicat tādas pašas darbības?"
 
 #: qml/ContextPage.qml:58
 msgctxt "@info/rich"
@@ -631,7 +630,7 @@ msgctxt ""
 "is the application name"
 msgid ""
 "What I was doing when the application <application>%1</application> crashed"
-msgstr "Ko es darīju, kad programma <application>%1</application> avarēja"
+msgstr "Ko es darīju, kad lietotne <application>%1</application> avarēja"
 
 #: qml/ContextPage.qml:71
 msgctxt "@action:check"
@@ -641,7 +640,7 @@ msgstr "Pamanīta neparasta darbvirsmas uzvedība"
 #: qml/ContextPage.qml:76
 msgctxt "@action:check"
 msgid "Custom settings of the application that may be related"
-msgstr "Pielāgoti programmas iestatījumi, kam varētu būt nozīme"
+msgstr "Pielāgoti lietotnes iestatījumi, kam varētu būt nozīme"
 
 #: qml/ContextPage.qml:85 qml/DeveloperPage.qml:262
 msgctxt "@title"
@@ -737,7 +736,7 @@ msgid ""
 "to generate a full backtrace. You can close some applications and try again."
 msgstr ""
 "Šis atpakaļceļš ir ļoti ierobežots, jo nepietika atmiņas, lai ģenerētu pilnu "
-"atpakaļceļu. Varat aizvērt kādu atvērto programmu (vai vairākas) un mēģināt "
+"atpakaļceļu. Varat aizvērt kādu atvērto lietotni (vai vairākas) un mēģināt "
 "vēlreiz."
 
 #: qml/DeveloperPage.qml:103 qml/Main.qml:122
@@ -797,7 +796,7 @@ msgid ""
 "The backtrace generation failed to prepare. This indicates a severe problem "
 "which you likely cannot resolve."
 msgstr ""
-"Neizdevās sagatavoties atpakaļceļa ģenerēšanai. Tas norāda uz servera "
+"Neizdevās sagatavoties atpakaļceļa ģenerēšanai. Tas norāda uz nopietnu "
 "problēmu, ko droši vien nevarat atrisināt."
 
 #: qml/DeveloperPage.qml:241
@@ -806,7 +805,7 @@ msgid ""
 "<emphasis strong='true'>First install the debugger application (%1), then "
 "click the <interface>Reload</interface> button.</emphasis>"
 msgstr ""
-"<emphasis strong='true'>Vispirms instalējiet atkļūdošanas programmu („%1“), "
+"<emphasis strong='true'>Vispirms instalējiet atkļūdošanas lietotni („%1“), "
 "bet pēc tam spiediet uz <interface>Pārlādēt</interface>.</emphasis>"
 
 #: qml/DeveloperPage.qml:245
@@ -816,8 +815,9 @@ msgid ""
 "to regenerate the backtrace by clicking the <interface>Reload</interface> "
 "button."
 msgstr ""
-"Atpakaļceļa ir apturēt atmiņas trūkums dēļ. Varat mēģināt no jauna ģenerēt "
-"atpakaļceļu, klikšķinot uz <interface>Pārlādēt</interface> pogas."
+"Atpakaļceļa ģenerēšana tika apturēta atmiņas trūkuma dēļ. Varat mēģināt no "
+"jauna ģenerēt atpakaļceļu, klikšķinot uz pogas <interface>Pārlādēt</"
+"interface>."
 
 #. i18nc here because that'd close the html tag but we need to append an unordered list of paths
 #: qml/DeveloperPage.qml:269
@@ -825,13 +825,14 @@ msgid ""
 "The packages containing debug information for the following application and "
 "libraries are missing:"
 msgstr ""
-"Trūkst pakotnes, kas satur informāciju par šādām programmām un lietotnēm:"
+"Trūkst pakotņu, kas satur atkļūdošanas informāciju šai lietotnei un "
+"bibliotēkām:"
 
 #: qml/DownloadSymbolsCheckBox.qml:20
 msgctxt "@label"
 msgid "Automatically download debug symbols to enhance crash reports"
 msgstr ""
-"Automātiski lejupielādējiet atkļūdošanas simbolus, lai uzlabotu avārijas "
+"Automātiski lejupielādēt atkļūdošanas simbolus, lai uzlabotu avāriju "
 "ziņojumus"
 
 #: qml/DownloadSymbolsCheckBox.qml:29
@@ -845,19 +846,19 @@ msgid ""
 msgstr ""
 "Avārijas ziņojumiem būs lielāka vērtība, ja no sistēmas izplatītāja vispirms "
 "lejupielādēsiet atkļūdošanas resursus.\n"
-"Tie var palielināt izmantoties atmiņas lietojumu un aizņemt vairāk laika, kā "
-"arī avārijas brīdī radīt nezināma izmēra lejupielādes. Lejupielādi sistēma "
-"automātiski izlaidīs, ja tā konstatē, ka interneta savienojums nav bezlimita."
+"Tie var palielināt atmiņas lietojumu un aizņemt vairāk laika, kā arī "
+"avārijas brīdī radīt nezināma izmēra lejupielādes. Lejupielādi sistēma "
+"automātiski izlaidīs, ja tā konstatē, ka interneta savienojums ir mērīts."
 
 #: qml/LoginPage.qml:14
 msgctxt "@title:window"
 msgid "Log in to the Bug Tracking System"
-msgstr "Ierakstīties kļūdu uzskaites sistēmā"
+msgstr "Pierakstīties kļūdu uzskaites sistēmā"
 
 #: qml/LoginPage.qml:66
 msgctxt "@info:status '1' is replaced with the short URL of the bugzilla "
 msgid "You need to login with your %1 account in order to proceed."
-msgstr "Lai turpinātu, ierakstieties savā „%1“ kontā."
+msgstr "Lai turpinātu, pierakstieties savā „%1“ kontā."
 
 #: qml/LoginPage.qml:71
 msgctxt "@label:textbox bugzilla account email"
@@ -872,7 +873,7 @@ msgstr "Parole:"
 #: qml/LoginPage.qml:84
 msgctxt "@option:check"
 msgid "Save login information using the KDE Wallet system"
-msgstr "Saglabāt ierakstīšanās informāciju KDE maka sistēmā"
+msgstr "Saglabāt pierakstīšanās informāciju KDE maka sistēmā"
 
 #: qml/LoginPage.qml:91
 msgctxt "@info/rich"
@@ -894,7 +895,7 @@ msgstr ""
 #: qml/LoginPage.qml:105
 msgctxt "@action:button"
 msgid "Login"
-msgstr "Ierakstīties"
+msgstr "Pierakstīties"
 
 #: qml/LoginPage.qml:106
 msgctxt "@info:tooltip"
@@ -902,7 +903,7 @@ msgid ""
 "Use this button to login to the KDE bug tracking system using the provided "
 "email address and password."
 msgstr ""
-"Spiediet, lai ierakstītos KDE kļūdu uzskaites sistēmā, izmantojot piedāvāto "
+"Spiediet, lai pierakstītos KDE kļūdu uzskaites sistēmā, izmantojot norādīto "
 "e-pasta adresi un paroli."
 
 #: qml/Main.qml:27
@@ -911,7 +912,7 @@ msgid ""
 "<para>You cannot report this error, because <application>%1</application> "
 "does not provide a bug reporting address.</para>"
 msgstr ""
-"<para>Par šo kļūdu nevarat ziņot, jo <application>%1</application> programmā "
+"<para>Par šo kļūdu nevarat ziņot, jo <application>%1</application> lietotnē "
 "nav norādīta kļūdu ziņošanas adrese.</para>"
 
 #: qml/Main.qml:34
@@ -927,7 +928,7 @@ msgid ""
 msgstr ""
 "<para>Tā kā radās kļūda pašā avāriju apstrādātājā,\n"
 "automātiskais ziņošanas process ir izslēgts, lai\n"
-"samazinātu turpmāko kļūdu risku<nl /><nl />\n"
+"samazinātu turpmāko kļūdu risku.<nl /><nl />\n"
 "Lūdzu, <link url='%1'>ziņojiet par šo kļūdu pašrocīgi\n"
 "</link> KDE kļūdu uzskaites sistēmā.\n"
 "Neaizmirstiet iekļaut atpakaļceļu no\n"
@@ -944,7 +945,7 @@ msgstr ""
 "<para>Ziņošanas palīgs ir izslēgts, jo avāriju apstrādes logs tika palaists "
 "drošajā režīmā.<nl />\n"
 "Varat pašrocīgi ziņot par šo kļūdu uz <link>%1</link> (ieskaitot atpakaļceļu "
-"no <interface>Informācija izstrādātājiem</interface>lapas.)</para>"
+"no <interface>Informācija izstrādātājiem</interface> lapas.)</para>"
 
 #: qml/Main.qml:53
 msgctxt "@info"
@@ -958,27 +959,24 @@ msgid ""
 "any side effects.</para>"
 msgstr ""
 "<para>Ziņošanas asistents ir izslēgts, jo avarējusī\n"
-"programma pēc palaišanas ir atjaunināta vai atinstalēta.\n"
+"lietotne pēc palaišanas ir atjaunināta vai atinstalēta.\n"
 "Tas novērš precīzu avāriju ziņošanu un varētu būt arī\n"
-"avārijas cēlonis.</para><para>Pēc atjaunināšanas\n"
+"avārijas cēlonis.</para>\n"
+"<para>Pēc atjaunināšanas\n"
 "vienmēr ir noderīgi izrakstīties no sistēmas un atkal tajā\n"
-"ierakstīties, lai visi atjauninājumi stātos spēkā un nerastos\n"
+"pierakstīties, lai visi atjauninājumi stātos spēkā un nerastos\n"
 "negaidīti blakus efekti.</para>"
 
 #: qml/Main.qml:65
-#, fuzzy
-#| msgctxt "@info"
-#| msgid ""
-#| "<para>You can help us improve KDE Software by reporting this error.<nl /"
-#| "><link url='%1'>Learn more about bug reporting.</link></para>"
 msgctxt "@info"
 msgid ""
 "<para>You can help us improve KDE Software by reporting this error. Please "
 "write your bug report in English.<nl /><link url='%1'>Learn more about bug "
 "reporting.</link></para>"
 msgstr ""
-"<para>Varat palīdzēt mums uzlabot KDE programmatūru, ziņojot par šo kļūdu."
-"<nl /><link url='%1'>Uzziniet vairāk par kļūdu ziņošanu.</link></para>"
+"<para>Varat palīdzēt mums uzlabot KDE programmatūru, ziņojot par šo kļūdu. "
+"Lūdzu, rakstiet kļūdas ziņojumu angļu valodā.<nl /><link url='%1'>Uzziniet "
+"vairāk par kļūdu ziņošanu.</link></para>"
 
 #: qml/Main.qml:95
 msgctxt "@info"
@@ -986,8 +984,8 @@ msgid ""
 "There was not enough memory to gather crash information. You can close some "
 "applications to free up memory and try again."
 msgstr ""
-"Pietrūk atmiņas informācijas par avāriju iegūšanai. Varat aizvērt kādu "
-"programmu (vai vairākas), lai atbrīvotu atmiņu, un mēģināt vēlreiz."
+"Pietrūkst atmiņas informācijas par avāriju iegūšanai. Varat aizvērt kādu "
+"lietotni (vai vairākas), lai atbrīvotu atmiņu, un mēģināt vēlreiz."
 
 #: qml/Main.qml:101
 msgctxt "@info"
@@ -1024,7 +1022,7 @@ msgstr "Avāriju apstrādātājs"
 #: qml/MainPage.qml:35
 msgctxt "@info"
 msgid "<application>%1</application> has closed unexpectedly."
-msgstr "<para>„<application>%1</application>“ negaidīti aizvērās.</para>"
+msgstr "<application>%1</application> negaidīti aizvērās."
 
 #: qml/MainPage.qml:62
 msgctxt "@action"
@@ -1141,11 +1139,11 @@ msgid ""
 msgstr ""
 "<subtitle>Avārijas apstākļus aprakstiet pēc iespējas sīkāk:</subtitle>\n"
 "<list>\n"
-"<item>Aprakstiet, kādas darbības veicāt programmā un ārpus tās tieši pirms "
+"<item>Aprakstiet, kādas darbības veicāt lietotnē un ārpus tās tieši pirms "
 "avārijas.</item>\n"
-"<item>Atzīmējiet, ja novērojāt kādu neparastu uzvedību programmā vai visā "
+"<item>Atzīmējiet, ja novērojāt kādu neparastu uzvedību lietotnē vai visā "
 "ierīcē.</item>\n"
-"<item>Miniet par programmā izmantoto konfigurāciju, kas nav noklusējuma</"
+"<item>Miniet par lietotnē izmantoto konfigurāciju, kas nav noklusējuma</"
 "item>\n"
 "</list>"
 
@@ -1317,7 +1315,7 @@ msgstr ""
 "<para><note>Tā kā efektīvai atkļūdošanai ir nepieciešama saziņa starp jums "
 "un izstrādātājiem,\n"
 "lai turpinātu ziņošanu par šo kļūdu, <emphasis strong='true'>lūdzam piekrist "
-"nosacījumam, ka izstrādātāji drīkst ar jums sazināties.</emphasis>.\n"
+"nosacījumam, ka izstrādātāji drīkst ar jums sazināties</emphasis>.\n"
 "</note></para><para>Varat aizvērt šo logu, ja jums šis nosacījums nav "
 "pieņemams.</para>"
 
@@ -1364,7 +1362,7 @@ msgstr "backtraceparsertest_manual"
 #: tests/backtraceparsertest/backtraceparsertest_manual.cpp:27
 #, kde-format
 msgid "The debugger name passed to the parser factory"
-msgstr "Atkļūdotāja nosaukums ir nodots parsētāja fabrikai"
+msgstr "Atkļūdotāja nosaukums, kas nodots parsētāja fabrikai"
 
 #: tests/backtraceparsertest/backtraceparsertest_manual.cpp:28
 #, kde-format
@@ -1379,7 +1377,7 @@ msgstr "„BugzillaLib“ tests („DrKonqi2“)"
 #: tests/bugzillalibtest/bugzillalibtest.cpp:120
 #, kde-format
 msgid "Test application for bugtracker manager lib"
-msgstr "Testa programma kļūdu uzskaites vadītāja bibliotēkai"
+msgstr "Testa lietotne kļūdu uzskaites vadītāja bibliotēkai"
 
 #: tests/bugzillalibtest/bugzillalibtest.cpp:122
 #, kde-format
@@ -1711,18 +1709,11 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Meklēt iespējamos dublikātu ziņojumus"
 
 #, fuzzy
-#~| msgctxt "@info:status"
-#~| msgid "Searching for duplicates (from %1 to %2)..."
 #~ msgctxt "@info"
 #~ msgid "Searching bug database for duplicates…"
 #~ msgstr "Meklē dublikātus (no %1 līdz %2)..."
 
 #, fuzzy
-#~| msgctxt "@info/rich"
-#~| msgid ""
-#~| "See if your bug has already been reported. Double click a report in the "
-#~| "list and compare it to yours. You can suggest that your crash is a "
-#~| "duplicate of that report or directly attach your information to it."
 #~ msgctxt "@info/rich"
 #~ msgid ""
 #~ "See if your bug has already been reported. Double click a report in the "
@@ -1734,23 +1725,16 @@ msgstr "„bugstest.kde.org“ parole"
 #~ "ir dublikāts citai, vai pievienot savu informāciju uzreiz pie tās."
 
 #, fuzzy
-#~| msgctxt "@info/plain bug resolution"
-#~| msgid "[Duplicate report]"
 #~ msgctxt "@title"
 #~ msgid "Duplicate?"
 #~ msgstr "[Dublikātziņojums]"
 
 #, fuzzy
-#~| msgid "There are no real duplicates"
 #~ msgctxt "@action:button"
 #~ msgid "Crash is a duplicate"
 #~ msgstr "Nav reālu dublikātu"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid ""
-#~| "Use this button to suggest that the crash you experienced is related to "
-#~| "this bug report"
 #~ msgctxt "@info:tooltip"
 #~ msgid ""
 #~ "Use this action when you are certain that your crash is a duplicate of "
@@ -1760,7 +1744,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ "saistīta ar šo kļūdas ziņojumu"
 
 #, fuzzy
-#~| msgid "There are no real duplicates"
 #~ msgctxt "@action:button"
 #~ msgid "Crash is not a duplicate"
 #~ msgstr "Nav reālu dublikātu"
@@ -1770,10 +1753,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Ieteikt šo kļūdu kā saistītu"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid ""
-#~| "Use this button to suggest that the crash you experienced is related to "
-#~| "this bug report"
 #~ msgctxt "@info:tooltip"
 #~ msgid ""
 #~ "Use this button to suggest that\n"
@@ -1785,17 +1764,11 @@ msgstr "„bugstest.kde.org“ parole"
 #~ "saistīta ar šo kļūdas ziņojumu"
 
 #, fuzzy
-#~| msgctxt "@action:button"
-#~| msgid "Suggest this crash is related"
 #~ msgctxt "@action:button"
 #~ msgid "This crash is not related"
 #~ msgstr "Ieteikt šo kļūdu kā saistītu"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid ""
-#~| "Your crash has already been reported as <a href=\"%1\">Bug %1</a>, which "
-#~| "is a duplicate of the <strong>closed</strong> <a href=\"%2\">Bug %2</a>."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Your crash has already been reported as <link url=\"%1\">Bug %1</link>, "
@@ -1806,10 +1779,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ "dublikāts <strong>slēgtai </strong> <a href=\"\">kļūdai %2</a>."
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid ""
-#~| "Your crash has already been reported as <a href=\"%1\">Bug %1</a> which "
-#~| "has been <strong>closed</strong>."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Your crash has already been reported as <link url=\"%1\">Bug %1</link> "
@@ -1819,10 +1788,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ "tika <strong>slēgta</strong>."
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid ""
-#~| "Your crash has already been reported as <a href=\"%1\">Bug %1</a>, which "
-#~| "is a <strong>duplicate</strong> of <a href=\"%2\">Bug %2</a>"
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Your crash has already been reported as <link url=\"%1\">Bug %1</link>, "
@@ -1833,10 +1798,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ "<strong>dublikāts</strong> <a href=\"%2\">kļūdai %2</a>"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid ""
-#~| "Your crash is a <strong>duplicate</strong> and has already been reported "
-#~| "as <a href=\"%1\">Bug %1</a>."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Your crash is a <emphasis strong='true'>duplicate</emphasis> and has "
@@ -1846,26 +1807,16 @@ msgstr "„bugstest.kde.org“ parole"
 #~ "href=\"%1\">kļūda %1</a>."
 
 #, fuzzy
-#~| msgctxt "@info bug status, %1 is the resolution"
-#~| msgid "Closed (%1)"
 #~ msgctxt "@action:button"
 #~ msgid "Close"
 #~ msgstr "Aizvērta (%1)"
 
 #, fuzzy
-#~| msgctxt "@title"
-#~| msgid "Crash Information"
 #~ msgctxt "@action:button"
 #~ msgid "Attach Additional Information"
 #~ msgstr "Avārijas informācija"
 
 #, fuzzy
-#~| msgctxt "@info/rich"
-#~| msgid ""
-#~| "Please read <link url='%1'>How to create useful crash reports</link> to "
-#~| "learn how to get a useful backtrace; install the needed packages (<link "
-#~| "url='%2'>list of files</link>) and click the <interface>Reload</"
-#~| "interface> button."
 #~ msgctxt "@info/rich"
 #~ msgid ""
 #~ "Please read <link url='%1'>How to create useful crash reports</link> to "
@@ -1883,17 +1834,11 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Izvēlēties faila nosaukumu"
 
 #, fuzzy
-#~| msgctxt "@action:button"
-#~| msgid "Report Bug"
 #~ msgctxt "@action"
 #~ msgid "Report Bug"
 #~ msgstr "Ziņot par kļūdu"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid ""
-#~| "<para>Executable: <application>%1</application> PID: <numid>%2</numid> "
-#~| "Signal: %3 (%4)</para>"
 #~ msgctxt ""
 #~ "@info Note the time information is divided into date and time parts"
 #~ msgid ""
@@ -1935,12 +1880,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ "nepieciešams instalēt dažas atkļūdošanas pakotnes.)"
 
 #, fuzzy
-#~| msgctxt "@info/rich"
-#~| msgid ""
-#~| "This assistant will guide you through the crash reporting process for "
-#~| "the KDE Bug Reports Database Site. All the information you enter on the "
-#~| "bug report must be in English, if possible, as KDE is formed "
-#~| "internationally."
 #~ msgctxt "@info/rich"
 #~ msgid ""
 #~ "This assistant will guide you through the crash reporting process for the "
@@ -2094,10 +2033,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ "Ja jums vēl nav konta, to varat izveidot šeit: <link>%1</link>"
 
 #, fuzzy
-#~| msgctxt "@info/rich"
-#~| msgid ""
-#~| "Then, enter your username and password and press the Login button. You "
-#~| "can use this login to directly access the KDE bug tracking system later."
 #~ msgctxt "@info/rich"
 #~ msgid ""
 #~ "Then, enter your e-mail address and password and press the Login button. "
@@ -2125,13 +2060,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Iespējamo dublikātu saraksts"
 
 #, fuzzy
-#~| msgctxt "@info/rich"
-#~| msgid ""
-#~| "This page will search the bug report database for similar crashes which "
-#~| "are possible duplicates of your bug. If there are similar bug reports "
-#~| "found, you can double click on them to see details. Then, read the "
-#~| "current bug report information so you can check to see if they are "
-#~| "similar. "
 #~ msgctxt "@info/rich"
 #~ msgid ""
 #~ "This page will search the bug report system for similar crashes which are "
@@ -2208,8 +2136,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ "pakotņu sistēma) vai arī to, ka KDE platformu kompilējāt no izejas kodiem."
 
 #, fuzzy
-#~| msgctxt "@info/rich"
-#~| msgid "<note>You should write in English.</note>"
 #~ msgctxt "@info/rich"
 #~ msgid ""
 #~ "<note>You should <strong>write those information in English</strong>.</"
@@ -2228,12 +2154,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ "adresi KDE kļūdu uzskaites sistēmā, lai vēlāk varat to apskatīt."
 
 #, fuzzy
-#~| msgctxt "@info/rich"
-#~| msgid ""
-#~| "If the process fails, you can click <interface>Retry</interface> to try "
-#~| "sending the bug report again. If the report cannot be sent because the "
-#~| "bug tracking database has a problem, you can save it to a file to "
-#~| "manually report later."
 #~ msgctxt "@info/rich"
 #~ msgid ""
 #~ "If the process fails, you can click <interface>Retry</interface> to try "
@@ -2251,11 +2171,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Paldies, ka piedalieties KDE izstrādē!"
 
 #, fuzzy
-#~| msgctxt "@info examples about information the user can provide"
-#~| msgid ""
-#~| "Widgets you have in your desktop and panels (both official and "
-#~| "unofficial), desktop settings (wallpaper plugin, themes), activities, "
-#~| "and dashboard configuration."
 #~ msgctxt "@info examples about information the user can provide"
 #~ msgid ""
 #~ "Widgets you have in your desktop and panels (both official and "
@@ -2314,8 +2229,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ "skatījāties."
 
 #, fuzzy
-#~| msgctxt "@action:button"
-#~| msgid "Sho&w Contents of the Report"
 #~ msgctxt "@action:button"
 #~ msgid "&Show Contents of the Report"
 #~ msgstr "Pa&rādīt šī ziņojuma saturu"
@@ -2376,8 +2289,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Informācija, kuru varat nodrošināt, varētu būt noderīga."
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Your problem has already been reported as bug <numid>%1</numid>."
 #~ msgctxt "@info"
 #~ msgid "Your problem has already been reported as bug %1."
 #~ msgstr "Jūsu problēma jau ir tikusi ziņota kā kļūda <numid>%1</numid>"
@@ -2448,8 +2359,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Turpināt"
 
 #, fuzzy
-#~| msgid ""
-#~| "You are going to mark your crash as related to bug <numid>%1</numid>"
 #~ msgid "You are going to mark your crash as related to bug %1"
 #~ msgstr ""
 #~ "Jūs gatavojaties atzīmēt savu avāriju kā saistītu ar kļūdu <numid>%1</"
@@ -2476,17 +2385,11 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Lietojiet šo pogu, lai atkārtotu kļūdas ziņojuma ielādi."
 
 #, fuzzy
-#~| msgctxt "@info:status"
-#~| msgid "Loading information about bug <numid>%1</numid> from %2...."
 #~ msgctxt "@info:status"
 #~ msgid "Loading information about bug %1 from %2...."
 #~ msgstr "Ielādē informāciju par kļūdu <numid>%1</numid> no %2..."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Backtrace of the crash I experienced:\n"
-#~| "\n"
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Backtrace of the crash I experienced:\n"
@@ -2561,11 +2464,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Nē, ļauj man lasīt ziņojumu, ko izvēlējos"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid ""
-#~| "The report you selected (bug <numid>%1</numid>) is already marked as "
-#~| "duplicate of bug <numid>%2</numid>. Do you want to read that report "
-#~| "instead? (recommended)"
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "The report you selected (bug %1) is already marked as duplicate of bug "
@@ -2641,8 +2539,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "<h2>Papildu komentāri</h2>%1"
 
 #, fuzzy
-#~| msgctxt "@info:status"
-#~| msgid "Showing bug <numid>%1</numid>"
 #~ msgctxt "@info:status"
 #~ msgid "Showing bug %1"
 #~ msgstr "Rāda kļūdu <numid>%1</numid>"
@@ -2668,8 +2564,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Analizēto avārijas detaļu rezultāti"
 
 #, fuzzy
-#~| msgctxt "@title"
-#~| msgid "KDE Bug Tracking System Login"
 #~ msgid "the KDE Bug Tracking System"
 #~ msgstr "KDE kļūdu uzskaites sistēmas pieteikšanās"
 
@@ -2719,8 +2613,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Piemēri: %1"
 
 #, fuzzy
-#~| msgctxt "@info:status"
-#~| msgid "Error when trying to login: <message>%1.</message>"
 #~ msgctxt "@info:status"
 #~ msgid "Error when trying to login: <message>%1</message>"
 #~ msgstr "Radās kļūda, mēģinot pieteikties: <message>%1.</message>"
@@ -2730,22 +2622,16 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Pieteicies KDE kļūdu uzskaites sistēmā (%1) kā: %2."
 
 #, fuzzy
-#~| msgctxt "@info:status '1' is a url, '2' the username"
-#~| msgid "Performing login at %1 as %2..."
 #~ msgctxt "@info:status '1' is a url, '2' the e-mail address"
 #~ msgid "Performing login at %1 as %2..."
 #~ msgstr "Veic pieteikšanos pie %1 kā %2..."
 
 #, fuzzy
-#~| msgctxt "@info:status/rich"
-#~| msgid "<b>Error: Invalid username or password</b>"
 #~ msgctxt "@info:status"
 #~ msgid "<b>Error: Invalid e-mail address or password</b>"
 #~ msgstr "<b>Kļūda: nederīgs lietotājvārds vai parole</b>"
 
 #, fuzzy
-#~| msgctxt "@action:button"
-#~| msgid "Retry..."
 #~ msgctxt "@action/button retry button in error widget"
 #~ msgid "Retry"
 #~ msgstr "Mēģināt vēlreiz..."
@@ -2850,10 +2736,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Meklēt vairāk ziņojumu"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid ""
-#~| "Use this button to search for more similar bug reports on an earlier "
-#~| "date."
 #~ msgctxt "@info:tooltip"
 #~ msgid "Use this button to search for more similar bug reports"
 #~ msgstr ""
@@ -2928,57 +2810,41 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Meklēšana apturēta."
 
 #, fuzzy
-#~| msgctxt "@info:status"
-#~| msgid "Search stopped. Showing results from %1 to %2"
 #~ msgctxt "@info:status"
 #~ msgid "Search stopped. Showing results."
 #~ msgstr "Meklēšana apturēta. Rāda rezultātus no %1 līdz %2"
 
 #, fuzzy
-#~| msgctxt "@info/plain bug status"
-#~| msgid "[Open]"
 #~ msgctxt "@info bug status"
 #~ msgid "[Open]"
 #~ msgstr "[Atvērta]"
 
 #, fuzzy
-#~| msgctxt "@info/plain bug resolution"
-#~| msgid "[Fixed]"
 #~ msgctxt "@info bug resolution"
 #~ msgid "[Fixed]"
 #~ msgstr "[Salabota]"
 
 #, fuzzy
-#~| msgctxt "@info/plain bug resolution"
-#~| msgid "[Non-reproducible]"
 #~ msgctxt "@info bug resolution"
 #~ msgid "[Non-reproducible]"
 #~ msgstr "[Nav atkārtojama]"
 
 #, fuzzy
-#~| msgctxt "@info/plain bug resolution"
-#~| msgid "[Invalid]"
 #~ msgctxt "@info bug resolution"
 #~ msgid "[Invalid]"
 #~ msgstr "[Nederīga]"
 
 #, fuzzy
-#~| msgctxt "@info/plain bug resolution"
-#~| msgid "[External problem]"
 #~ msgctxt "@info bug resolution"
 #~ msgid "[External problem]"
 #~ msgstr "[Ārēja problēma]"
 
 #, fuzzy
-#~| msgctxt "@info/plain bug status"
-#~| msgid "[Incomplete]"
 #~ msgctxt "@info bug status"
 #~ msgid "[Incomplete]"
 #~ msgstr "[Nepilnīga]"
 
 #, fuzzy
-#~| msgctxt "@info:status"
-#~| msgid "Showing results from %1 to %2"
 #~ msgctxt "@info:status"
 #~ msgid "Showing results."
 #~ msgstr "Rāda rezultātus no %1 līdz %2"
@@ -3008,10 +2874,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ "Lūdzu, neilgu laiku uzgaidiet un mēģiniet vēlreiz."
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid ""
-#~| "The report is going to be <strong>attached</strong> to bug <numid>%1</"
-#~| "numid>. <a href=\"#\">Cancel</a>"
 #~ msgctxt "@label"
 #~ msgid ""
 #~ "The report is going to be <strong>attached</strong> to bug %1. <a href=\"#"
@@ -3079,11 +2941,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ "visas darbvirsmas uzvedību vai izskatu"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid ""
-#~| "Check this option if you can provide application specific details or "
-#~| "settings that may be related to the crash. You can check the examples "
-#~| "(if available.)"
 #~ msgctxt "@info:tooltip"
 #~ msgid ""
 #~ "Check this option if you can provide application specific details or "
@@ -3094,11 +2951,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ "piemērus (ja pieejami)."
 
 #, fuzzy
-#~| msgctxt "@info:whatsthis"
-#~| msgid ""
-#~| "Check this option if you can provide application specific details or "
-#~| "settings that may be related to the crash. You can check the examples "
-#~| "(if available.)"
 #~ msgctxt "@info:whatsthis"
 #~ msgid ""
 #~ "Check this option if you can provide application specific details or "
@@ -3141,12 +2993,10 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "<strong>Vai vēlaties turpināt ziņošanas procesu?</strong>"
 
 #, fuzzy
-#~| msgid "No, do not file a new bug report, and cancel the assistant"
 #~ msgid "No, do not file &a new bug report, and cancel the assistant"
 #~ msgstr "Nē, neaizpildīt jaunu kļūdas ziņojumu un aizvērt palīgu"
 
 #, fuzzy
-#~| msgid "Proceed with reporting the bug"
 #~ msgid "Proceed with reporting &the bug"
 #~ msgstr "Turpināt kļūdas ziņošanas procesu"
 
@@ -3157,12 +3007,10 @@ msgstr "„bugstest.kde.org“ parole"
 #~ "situāciju?</strong>"
 
 #, fuzzy
-#~| msgid "Not really sure: mark as a possible duplicate"
 #~ msgid "Not &really sure: mark as a possible duplicate"
 #~ msgstr "Neesmu īsti pārliecināts: atzīmēt kā iespējamu dublikātu"
 
 #, fuzzy
-#~| msgid "Completely sure: attach my information to this report"
 #~ msgid "Completely sure: attach my &information to this report"
 #~ msgstr "Pilnīgi pārliecināts: pievienot manu informāciju šim ziņojumam"
 
@@ -3181,14 +3029,10 @@ msgstr "„bugstest.kde.org“ parole"
 #~ "piemēri</a>)"
 
 #, fuzzy
-#~| msgctxt "@label:textbox bugzilla account password"
-#~| msgid "Password:"
 #~ msgid "Password input"
 #~ msgstr "Parole:"
 
 #, fuzzy
-#~| msgctxt "@label:textbox bugzilla account username"
-#~| msgid "Username:"
 #~ msgid "Username input"
 #~ msgstr "Lietotājvārds:"
 
@@ -3201,8 +3045,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Pārstartēt programmu pēc pogas 'Pabeigt' nospiešanas"
 
 #, fuzzy
-#~| msgctxt "@action:button"
-#~| msgid "Report Bug"
 #~ msgctxt "@action:button"
 #~ msgid "Report &Bug"
 #~ msgstr "Ziņot par kļūdu"
@@ -3283,8 +3125,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Mandriva"
 
 #, fuzzy
-#~| msgctxt "@label:listbox KDE distribution method"
-#~| msgid "SuSE/OpenSUSE"
 #~ msgctxt "@label:listbox KDE distribution method"
 #~ msgid "OpenSUSE"
 #~ msgstr "SuSE/OpenSUSE"
@@ -3302,8 +3142,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Slackware"
 
 #, fuzzy
-#~| msgctxt "@label:listbox KDE distribution method"
-#~| msgid "Kubuntu/Ubuntu (and derivatives)"
 #~ msgctxt "@label:listbox KDE distribution method"
 #~ msgid "Ubuntu (and derivatives)"
 #~ msgstr "Kubuntu/Ubuntu (un atvasinājumi)"
@@ -3379,8 +3217,6 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Ļaut %1 uzstādīt sīkdatnes"
 
 #, fuzzy
-#~| msgctxt "@action:button do not allow bugs.kde.org to set cookies"
-#~| msgid "No, do not allow"
 #~ msgctxt "@action:button do not allow the bugzilla website to set cookies"
 #~ msgid "No, do not allow"
 #~ msgstr "Nē, neļaut"
@@ -3490,16 +3326,12 @@ msgstr "„bugstest.kde.org“ parole"
 #~ msgstr "Vai esat pārliecināts?"
 
 #, fuzzy
-#~| msgctxt "@label:textbox"
-#~| msgid "Details about the crash"
 #~ msgctxt ""
 #~ "@option:check kind of information the user can provide about the crash"
 #~ msgid "Details about the application configuration"
 #~ msgstr "Avārijas detaļas"
 
 #, fuzzy
-#~| msgctxt "@action:button"
-#~| msgid "Report Bug"
 #~ msgctxt "@info/plain report to KDE bugtracker addres"
 #~ msgid "Report to %1"
 #~ msgstr "Ziņot par kļūdu"
